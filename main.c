@@ -12,7 +12,7 @@ int main(){
 
         if(arr[i] < min)min= arr[i];
     }
-        printf("Max: %d, Min: %d\n", max, min);
+        printf("Max: , Min: %d\n", max, min);
 
             return 0;
 
